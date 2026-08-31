@@ -1,0 +1,6 @@
+{
+  "name": "Café Titanic - Restaurant & Brunch",
+  "description": "Site officiel et menu gastronomique du Café Titanic à Rabat, Maroc. Boissons chaudes, jus frais, brunchs d'exception, petits déjeuners et desserts raffinés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

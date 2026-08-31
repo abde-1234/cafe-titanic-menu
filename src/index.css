@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-sans-main {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #fceaa1 0%, #dfb758 45%, #b38b29 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .border-gold-subtle {
+    border-color: rgba(212, 175, 55, 0.25);
+  }
+
+  .bg-gold-glow {
+    box-shadow: 0 0 35px -5px rgba(212, 175, 55, 0.15);
+  }
+
+  .bg-radial-vignette {
+    background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.08) 0%, rgba(12, 13, 16, 0.95) 75%, #08080a 100%);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #090a0d;
+  color: #f3f3f3;
+  overflow-x: hidden;
+}
